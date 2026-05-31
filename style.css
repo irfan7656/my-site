@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height :100px;
+}
+.nav a:hover{
+    font-size:35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.logo {
+    font-size:40px;
+    font-weight: bold;
+}
+.logo:hover{
+    color :rgb(198, 171, 20);
+    font-size: 45px;
+    /* border:1px solid rgb(49, 47, 47); */
+    border-radius :3px;
+    box-shadow: 1px 1px 0 3px whitesmoke;
+
+}
+button:hover{
+    background:darkblue;
+    transform:scale(1.05);
+
+}
+footer i{
+    margin:0 10px;
+    font-size:20px;
+}
+
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: lightblue;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: blue;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    height: 100px;
+}
+.social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+    margin-top:5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+.hero h1,p,social-icons,button {
+ animation:slideleft 2s ease-out;
+}
+
+
+@keyframes slideleft {
+    from{
+        opacity:0;
+        transform:translateX(-300px);
+    }
+    to{
+        opacity :1;
+        transform:translateX(0);
+    }
+}
